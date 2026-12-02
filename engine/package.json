@@ -6,11 +6,11 @@
   "author": "David Portal",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/stargazingdave/audio-web.git",
-    "directory": "storm/engine"
+    "url": "git+https://github.com/stargazingdave/storm.git",
+    "directory": "engine"
   },
-  "homepage": "https://github.com/stargazingdave/audio-web/tree/main/storm/engine#readme",
-  "bugs": "https://github.com/stargazingdave/audio-web/issues",
+  "homepage": "https://github.com/stargazingdave/storm/tree/main/engine#readme",
+  "bugs": "https://github.com/stargazingdave/storm/issues",
   "keywords": ["audio", "rain", "thunder", "procedural-audio", "web-audio", "wasm"],
   "publishConfig": {
     "access": "public",
