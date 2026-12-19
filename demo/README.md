@@ -1,22 +1,24 @@
 # Storm demo
 
-Private Vite/React player consuming [Storm Synth](../engine/README.md) and
-[Audio UI Kit](../../ui/README.md). Run installation and scripts from the
-[workspace root](../../README.md); the demo is not an npm library.
+Private Vite/React player consuming the published [Storm Synth](https://www.npmjs.com/package/storm-synth)
+and [Audio UI Kit](https://www.npmjs.com/package/audio-ui-kit) packages. Run
+installation and scripts from `demo/`.
 
 ## Run and verify
 
 ```sh
+npm ci
 npm run dev
 npm run build
-npm run test:ui
+npm test
 npm run preview
 ```
 
 Development is at http://127.0.0.1:5173/; production preview is at port 4173.
-The workspace build compiles both libraries before Vite. The demo uses the UI
-library's automatic styles and adds CSS overrides in `src/styles.css`.
-See the root README for testing under a Pages subpath and deployment setup.
+The demo uses the UI library's automatic styles and adds CSS overrides in
+`src/styles.css`. To build for the public site, set `VITE_BASE_PATH=/storm/`.
+The GitHub Pages workflow builds `demo/dist/` with the configured Pages base
+path and deploys it on pushes to `main`.
 
 ## Player layout
 
